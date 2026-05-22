@@ -1,0 +1,128 @@
+/* Aqui incorporamos estilos */
+
+.hero{
+    background: linear-gradient(135deg, #104594, #6795bf);
+
+    color: white;
+
+    padding: 80px 20px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    margin-bottom: 40px;
+}
+
+.hero h1{
+    font-size: 40px;
+    color: #ffffff;
+    justify-content: center;
+}
+
+.hero p{
+    font-size: 20px;
+}
+
+
+/* Aqui se inicia a trabajar el contenido */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #000000 ;
+  font-size: 31px;
+  padding: 10px;
+  text-align: left;
+}
+h2 {
+color:#333 ;
+font-size: 30px;
+padding: 2px;
+text-align: left;   
+}
+
+ul{
+  padding-left: 35px;
+  line-height: 1.8;
+}
+form {
+  width: 90%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 7px;
+  border: 1px solid #ccc;
+}
+
+input[type=submit] {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+input[type="submit"]{
+
+    background: linear-gradient(135deg, #0d6efd, #0056b3);
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 25px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover{
+
+    transform: scale(1.05);
+
+}
+
+input[type=submit]:hover {
+  background-color: #084298 ;
+
+}
+
+/* Aqui le damos estilo a los formularios */
+
+#formulario h1 {
+  font-size: 30px;
+  color: #000000;
+  line-height: 1.5;
+}
+
+#formulario h2 {
+  font-size: 15px;
+  color: #333 ;
+  line-height: 1.5;
+}
