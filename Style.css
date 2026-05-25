@@ -1,6 +1,27 @@
-/* Aqui incorporamos estilos */
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    background-color: #f4f4f4;
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #333;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
 
 .hero{
+
     background: linear-gradient(135deg, #104594, #6795bf);
 
     color: white;
@@ -9,80 +30,150 @@
 
     text-align: center;
 
-    border-radius: 15px;
+    border-radius: 0 0 20px 20px;
 
     margin-bottom: 40px;
 }
 
 .hero h1{
-    font-size: 40px;
-    color: #ffffff;
-    justify-content: center;
+
+    font-size: 55px;
+
+    margin-bottom: 10px;
+
+    color: white;
 }
 
 .hero p{
+
     font-size: 20px;
+
+    opacity: 0.9;
 }
 
 
-/* Aqui se inicia a trabajar el contenido */
+/* =========================
+   CONTENEDORES
+========================= */
 
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  margin: 0;
-  padding: 20px;
+.container{
+
+    background: white;
+
+    max-width: 900px;
+
+    margin: auto;
+
+    margin-bottom: 40px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
 }
 
-body{
-    font-family: 'Poppins', sans-serif;
+.container:hover{
+
+    transform: translateY(-5px);
 }
 
-.container {
-  max-width: 900px;
-  margin: auto;
-  padding: 20px;
-  margin-top: 40px;
-  margin-bottom: 40px;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+/* =========================
+   TITULOS
+========================= */
+
+h1{
+
+    color: #111;
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
 }
 
-h1 {
-  color: #000000 ;
-  font-size: 31px;
-  padding: 10px;
-  text-align: left;
+h2{
+
+    color: #444;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
 }
-h2 {
-color:#333 ;
-font-size: 30px;
-padding: 2px;
-text-align: left;   
+
+
+/* =========================
+   FORMULARIO
+========================= */
+
+#formulario h1{
+
+    font-size: 35px;
 }
+
+#formulario h2{
+
+    font-size: 18px;
+
+    font-weight: 400;
+}
+
+
+/* =========================
+   LISTAS
+========================= */
 
 ul{
-  padding-left: 35px;
-  line-height: 1.8;
-}
-form {
-  width: 90%;
-  padding: 12px;
-  margin-top: 5px;
-  margin-bottom: 15px;
-  border-radius: 7px;
-  border: 1px solid #ccc;
+
+    padding-left: 30px;
+
+    line-height: 2;
 }
 
-input[type=submit] {
-  background-color: #0d6efd;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  border-radius: 5px;
-  cursor: pointer;
 
+/* =========================
+   INPUTS
+========================= */
+
+input[type="text"],
+input[type="email"]{
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 10px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+
+    transition: 0.3s;
 }
+
+input[type="text"]:focus,
+input[type="email"]:focus{
+
+    border-color: #0d6efd;
+
+    outline: none;
+
+    box-shadow: 0px 0px 5px rgba(13,110,253,0.4);
+}
+
+
+/* =========================
+   BOTÓN
+========================= */
+
 input[type="submit"]{
 
     background: linear-gradient(135deg, #0d6efd, #0056b3);
@@ -106,23 +197,99 @@ input[type="submit"]:hover{
 
     transform: scale(1.05);
 
+    background: linear-gradient(135deg, #0056b3, #003f88);
 }
 
-input[type=submit]:hover {
-  background-color: #084298 ;
 
+/* =========================
+   MENSAJE JAVASCRIPT
+========================= */
+
+#mensaje{
+
+    font-weight: bold;
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    font-size: 16px;
 }
 
-/* Aqui le damos estilo a los formularios */
 
-#formulario h1 {
-  font-size: 30px;
-  color: #000000;
-  line-height: 1.5;
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background: #111;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 50px;
 }
 
-#formulario h2 {
-  font-size: 15px;
-  color: #333 ;
-  line-height: 1.5;
+footer a{
+
+    color: #4da3ff;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+footer a:hover{
+
+    text-decoration: underline;
+}
+
+
+/* =========================
+   ICONOS
+========================= */
+
+i{
+
+    margin-right: 10px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size: 38px;
+    }
+
+    .hero p{
+
+        font-size: 16px;
+    }
+
+    .container{
+
+        width: 90%;
+
+        padding: 20px;
+    }
+
+    h1{
+
+        font-size: 28px;
+    }
+
+    h2{
+
+        font-size: 22px;
+    }
+
 }
